@@ -13,6 +13,7 @@ public class Main {
 
         carlos.saludar();
         ana.mostrarEdad();
+        
 
         // Se copia la referencia, no el objeto: ambas variables apuntan ahora a Ana.
         carlos = ana;
